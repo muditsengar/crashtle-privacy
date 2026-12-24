@@ -44,10 +44,10 @@ a{color:var(--sky)}
 <p>All of it is sent over an encrypted connection. Our databases store no internet addresses. Cloudflare, which runs our server, can handle them for a short time to deliver the data and to stop abuse.</p>
 
 <h2>Sign-in with Google (your choice)</h2>
-<p>If you sign in, Google confirms who you are. Our server keeps only a scrambled number (hash) made from your account number, so that it can find your backup on another phone. It does not keep your mail address, name or picture.</p>
+<p>If you sign in, Google confirms who you are. Our server keeps only a scrambled number (hash) made from your account number, so that it can find your backup on another phone. The signed message from Google that proves the sign-in also contains your mail address and can contain your name and the address of your picture. Our server checks the message, takes only the account number and keeps nothing else of it.</p>
 
 <h2>Purchases</h2>
-<p>Payments are made through Google Play. We never see your card or bank details. To check that a purchase is real, the app sends the receipt number from Google Play, the product and a random code to our server, which asks Google. The server keeps the product, the time and scrambled numbers (hashes) of the receipt and the code. Until Google has marked the purchase as finished, normally within minutes and at most about 30 days, it also keeps the receipt number itself, so that a paid purchase is not lost. Google also tells our server about purchases and refunds. These records are not connected to your game or your name.</p>
+<p>Payments are made through Google Play. We never see your card or bank details. To check that a purchase is real, the app sends the receipt number from Google Play, the product and a random code to our server, which asks Google. The server keeps the product, the time and scrambled numbers (hashes) of the receipt and the code. Until Google has marked the purchase as finished, normally within minutes and at most about 30 days, it also keeps the receipt number itself, so that a paid purchase is not lost. Google also tells our server about purchases and refunds. These records contain no name and no mail address. Each time you press a price, the app makes a random number. It stands in these records and in the records of how the app works, so that we can find out what happened when a payment goes wrong.</p>
 
 <h2>Ads</h2>
 <p>Ads come from Google AdMob. AdMob can use your device's advertising ID, your internet address and the approximate place worked out from it, and how you use ads, to show and measure ads and to stop fraud. In the European Economic Area, the United Kingdom and Switzerland the app asks you first, and you can change your choice in the settings of the app. If you buy "No ads", no ads are loaded.</p>
@@ -66,17 +66,18 @@ a{color:var(--sky)}
 
 <h2>How long we keep it</h2>
 <ul>
-<li>Backup and place in the list of all time: until you delete them, or after two years without use.</li>
+<li>Backup and place in the list of all time: until you delete them; without use for 90 days, or for two years if you signed in with Google. If you come back later, your phone simply sends its game again.</li>
 <li>Points of a contest week: about two months.</li>
-<li>Records of how the app works: up to 120 days. After that we keep only daily sums without any person, such as "level 12 was won 340 times".</li>
+<li>Records of how the app works, and the kind of phone: up to 120 days, or 120 days after the last use. After that we keep only daily sums without any person, such as "level 12 was won 340 times".</li>
 <li>Records of purchases: up to 600 days.</li>
 </ul>
 
 <h2 id="delete">Delete your data</h2>
 <div class="card delete">
-<p><strong>In the app:</strong> Settings, "Delete my online data". Backup, contest points and records are deleted from our server at once and for good, and the app stops sending them. The game on your phone stays; uninstalling the app removes that, too.</p>
+<p><strong>In the app:</strong> Settings, "Delete my online data". Backup, contest points and the records of this phone are deleted from our server at once and for good, and the app stops sending them. The game on your phone stays; uninstalling the app removes that, too.</p>
+<p><strong>Several phones with the same Google account:</strong> the backup is gone for all of them at once. On each other phone the app stops sending as soon as it is opened the next time, and the records of that phone are deleted then. Records of a phone that is not opened again, or of an earlier installation, are deleted after 120 days.</p>
 <p><strong>Without the app:</strong> write to <a href="mailto:developer.matrology@gmail.com?subject=Delete%20my%20Crashtle%20data">developer.matrology@gmail.com</a> with the subject "Delete my Crashtle data" and the help code of your phone (in the app: Settings, at the very bottom). If you signed in with Google, you can also install the app again, sign in and delete the data yourself. We answer within 30 days.</p>
-<p><strong>What stays for a while:</strong> records of purchases without your name (up to 600 days, to prevent misuse and to handle refunds), and daily sums without any person. For data held by Google, see <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+<p><strong>What stays for a while:</strong> records of purchases without your name (up to 600 days, to prevent misuse and to handle refunds), a scrambled number (hash) that tells our server that this phone was deleted (two years, so that an old phone does not bring everything back), and daily sums without any person. For data held by Google, see <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 </div>
 
 <h2>Children</h2>
